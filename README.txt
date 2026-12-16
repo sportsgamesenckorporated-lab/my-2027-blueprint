@@ -1,1 +1,1 @@
-Export backup first. Upload all files to existing repository root, replacing matching files. Do not upload backups. Reopen app after deployment. Existing storage key is unchanged. Public assets include pillar posters and personal goal text. Review before publishing.
+Alpha 1.2: export a backup before updating. Upload all extracted files to the existing GitHub Pages repository root. Existing local storage key and backup schema retained. Routine reminders are in-app only. No cloud sync. Public repository: do not upload private backups.
